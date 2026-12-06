@@ -9,7 +9,7 @@ import '@fontsource/noto-sans-tamil/700.css';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Tamil Garden • Learn Tamil',
+  title: 'Tamil Arumbu • Learn Tamil',
   description: 'Learn Tamil letters, first words, and ஆத்திச்சூடி one lesson at a time.',
 };
 

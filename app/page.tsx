@@ -72,7 +72,7 @@ export default function Home() {
       <aside className={'sidebar ' + (menu ? 'show-menu' : '')}>
         <button className="brand" onClick={() => navigate('path')}>
           <span className="brand-icon"><Sprout size={25}/></span>
-          <span>Tamil Garden<small lang="ta">தமிழ்த் தோட்டம்</small></span>
+          <span>Tamil Arumbu<small lang="ta">தமிழரும்பு</small></span>
         </button>
         <nav aria-label="Main">
           <button className={view !== 'chart' ? 'nav selected' : 'nav'} onClick={() => navigate('path')}><House size={19}/> Learning path</button>
